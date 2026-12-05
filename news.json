@@ -1,30 +1,37 @@
 {
- "date": "2026-12-04",
- "updated": "12월 04일 19:05",
+ "date": "2026-12-05",
+ "updated": "12월 05일 11:14",
  "korea": [
   {
-   "topic": "연준",
-   "title": "트럼프 “금리 내려야”···고용보고서 앞두고 연준 의장의 경기 낙관론 강조",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcHMwMlVTMUQycDhfdGNLX0pWT2xJczNUWmFxT2JlcXJFcVl1REhJQU9EVDlQeE5wR0xKTWM1OWVaWXExN3FIeDVEZDR0TEhuZTNGelhzd2hpYWdIbC00RmJ1ZlRLNVA1ejJPczF2Yno3SjBTUmlTMFdOMU1EaktwVkMyZmhZVkczSjdXV1BnaTQzZEJ2RFp4NmUtQ1hBTktIODd5Y3FJQVlGX2s1dFE4MkZsQ1BXR1d6ZmZLMndTVE5VSzFxTXkzRktXT3ZTX2ZWMmZ1ZnhsaFVNdkhzTFpFWmRib3RfUWhEZ3V6aER0YVRPcmpUeDlJbzZXTWZ1YXRtdlk4QVc2djFpYmZ1a1FSdGRRQjhWVW1NT0hEZnJNR1pkLXotTFE?oc=5",
-   "source": "Benzinga",
-   "time": "12/04 18:43"
+   "topic": "금리",
+   "title": "미국 고용시장 급랭…연준 FOMC 금리 인상 전망은 유지",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15VmZ2SlF2LVRoRzFpeExOQ0oxd1F5RGxVTm1FNC1pa0ZVZ25USUxwcGZJWGlUR2JZQVdrRkVfTExURDZWaUR2NHppZ2hDUXVLLTA3el9wOVlXXzF1RGtLdDdXTlB2UFE?oc=5",
+   "source": "제민일보",
+   "time": "12/05 02:25"
   },
   {
-   "topic": "금리",
-   "title": "[다음 주 경제일정] 美 연준 FOMC 결과에 모든 시선…금리인상 가능성·점도표·워시 발언 주목",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qZHdFdlZveVBBdENOZTFKTS16b3htOTNma2ZwOE9PY1E5TFdfY2kxOVNDVUVjZnl6SXNabWpFdFB5UzVJMV84aGYzcGJkak5HUmNn0gFYQVVfeXFMTlNaMHlnS3BmVUNfbDJ6enpNNFdaV1FFNElPRlIwSWNDeUhIVHI5LWtMWWt5eFVyVXB3eDFqVzFjUGNLM2ZNZERjZE1xN25EVFVZMEsyREdHVg?oc=5",
-   "source": "SBS Biz",
-   "time": "12/04 10:56"
+   "topic": "연준",
+   "title": "美 실업률 4.0%, 연준 고용·금리 판단에 반영",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cWxFYzV0dFVBbzN4MmZIUWlSN1pGSER1V2lZWHNoYzU1bnlDYUczdUZjYkJRUkpRZXV1enJJTDJFOEhkZ3oyMklLV2pwRnBvQ1pfNmgzQTFsUWpmYnfSAV5BVV95cUxPNnFsRWM1dHRVQW8zeDJmSFFpUjdaRkhEdVdpWVhzaGM1NW55Q2FHM3VGY2JCUVJKUWV1dXpySUwyRThIZGd6MjJJS1dqcEZwb0NaXzZoM0ExbFFqZmJ3?oc=5",
+   "source": "토큰포스트",
+   "time": "12/04 23:05"
   },
   {
    "topic": "물가",
-   "title": "인도, 물가 급등에 기준금리 6%로 인상",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5faExwT0pQdzNmWUFqeDl4a3dKSElPdndpa0VQeHdMbUl2SFAyNXozNzRmY1FpNGtGUERXMmVSOHM0UTIyaFJIV0tteGw5UTNZZkc5TktZN3U2RHlGLVFoLUhESmtwT1Y0cmc?oc=5",
-   "source": "OBC 뉴스",
-   "time": "12/04 18:34"
+   "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+   "source": "https://www.theconnectmoney.com/",
+   "time": "12/05 08:38"
   }
  ],
  "world": [
+  {
+   "topic": "물가",
+   "title": "The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0UtQlJuMXRHVEJNbmxTU0RSSmQ2R3RNMUN3OEVSeklaYjJkdnpMb0ZmZEJjR3hqSEp5RjRaUmVQMHMwaURGdGpYWms0U09ERF8xSXVEZmZxcGlRbnFqZWJvajR3YnIxbkdMNGpwLW4yWWU3Q0c2aVRncXRZc21QZldVVmIxbmZWYXFN?oc=5",
+   "source": "The Press Democrat",
+   "time": "12/05 03:05"
+  },
   {
    "topic": "금리",
    "title": "Strong U.S. Jobs and Economy Make Federal Reserve Rate Hike Likely",
@@ -33,20 +40,13 @@
    "time": "12/04 17:29"
   },
   {
-   "topic": "고용",
-   "title": "A solid jobs report could clinch a Fed interest rate hike",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGM3XzVqNGFFX1FuZW9jenFZMzdHTHdkSDlQcEFFMktqdzBmVVdvR3Fad3p0UUJxckc0RVRwa2o3UUh1OS1RODJKXzNCVEtYTWNwNFVBZkhRY2MtSll6ZHhkUE1Xek53Qno1MWxhc1RZQWRzRkNjY1ZUTTE4UER5cTE5MWpjbVU?oc=5",
-   "source": "NBC News",
-   "time": "12/04 08:00"
-  },
-  {
    "topic": "중앙은행",
-   "title": "Bank of Japan sees inflation risks rising as markets price further rate hikes",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWjE5enF6Mk02RE5CNVg5NGwteEl5Sl9DdEVUMTlDc0hOTER6aGNYRV8ySUllRGFoc0JuZFk4WV9hRTVwc25pemFHd2ZneEhBTWlXZC01eXJ6WkJMMUFndWxoSVlCS2cyM0F4VGRvaTJrS2RDX3g2OXRMTmFTSDNYUVdvM0ZlVjNZNDAwUkRB?oc=5",
-   "source": "Traders Union",
-   "time": "12/04 15:11"
+   "title": "US Dollar Hits 21-Month High as Fed, ECB and Bank of Japan Face Critical December Decisions",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVJjQ1ZVaUs5MVkyNHdjQ3liQ2gzVnd3YzBpNDBJNFlad3kwM1pmaTdwYy1Bc1pmVTJxZ2tpMTRfcE5QRmxpQUFXbzNVRm5ySVlmNHV6VlFjeHZSNDdrdkhCTXlJV05UbndNU0hCSHhCVjk5Tl9tVUtIeFE3bEcxUzFoZw?oc=5",
+   "source": "Hokanews",
+   "time": "12/04 14:47"
   }
  ],
  "insight": null,
- "insight_time": "19:05"
+ "insight_time": "11:14"
 }
