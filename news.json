@@ -1,52 +1,52 @@
 {
- "date": "2026-12-26",
- "updated": "12월 26일 08:40",
+ "date": "2026-12-27",
+ "updated": "12월 27일 11:13",
  "korea": [
   {
    "topic": "금리",
-   "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
-   "source": "한겨레",
-   "time": "12/25 11:30"
+   "title": "[기준금리 동결] \"연속 인상 뒤 숨고르기\"…한은, 기준금리 연 3.00% 동결",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WNzRYVHRoWHNaeXdXYW1YV2VqZ3Fjdzc5T2VVNnJwQzIxVHpEZV83VTBkeWx0R1NuMjgtYnR6Z2czVUxERlVpTzFOOUk5QklyNG5NVDJQd1VDRWhwZDBZbzBsVQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "12/26 14:15"
+  },
+  {
+   "topic": "환율",
+   "title": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbEZ0S0hDWTAtcmVqbS1hMWE0U0ZUOVAtd21aZS1KdkZEeUx5bi1VSkgwci12TVd1aV9kSGdZNndIRmdwMXc3RjRxNVBjWS1uR0N5SkhVSXdQVlQ3N0lIRNIBeEFVX3lxTFBRNVNELVM4QWxSSnZTdTFTQm5kbk1nRHJKaG9TVTlad0RUZGJPXzh0Ti1hX3dfamoyNUtyS3YwdnpYQWdOVm5OUjJlckRkS2w5elh6WXlQb2dMUHJfUm5NRmdReHVfRlNZSHBkeEVRMjFuSGZxVzNEWQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/27 07:00"
   },
   {
    "topic": "연준",
-   "title": "[금리·물가 예측] 근원 PCE 3년 최고…연준 3연속 인상 57%, 하루 7%p↑",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rWUdRZ1BMdDVhZDZsZWNPS0dJc3lzaEc3bUhUekVjaTFNbnRtSk9FMUZjNGIwdHdNRVZ0bEJkejlPRVFDUDFqdWxn?oc=5",
-   "source": "코인리더스",
-   "time": "12/25 13:04"
-  },
-  {
-   "topic": "성장",
-   "title": "올 성장률 3.8% 전망에도 고용창출 능력 8년 만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWVotLWY2UDFLQ05DLVlld3FyR1ZfME52RUxzSUw2WU4ySVdmUkJyZjhBVUpDdFFDb1BlaWNhYTVvc0JSZ2pzTHRhRFc5YzlhZUNSVFczeko4c2ctX3NsLXlRdzVWOWx0?oc=5",
-   "source": "Dosya Haber",
-   "time": "12/26 02:16"
+   "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
+   "source": "이데일리",
+   "time": "12/26 11:18"
   }
  ],
  "world": [
   {
    "topic": "금리",
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
-   "source": "LiveChennai",
-   "time": "12/25 08:53"
+   "title": "Federal Reserve raises interest rates, citing persistent inflation",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "source": "Mahomet Daily",
+   "time": "12/26 13:32"
   },
   {
    "topic": "물가",
-   "title": "Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80XzNzcFNGOW94alpkUkprNVFlMEhZSjdDeUVNdGdUUUlpN1pMLXlDdkNRM2lXSjM4YWRjemp2cTN4LXhFVnIzS3JrbmMxTGxDdlJnWg?oc=5",
-   "source": "bloomingbit",
-   "time": "12/26 05:23"
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkJnZnZUMU9jRHdXODBUbWhoY2liNE12U3Via29VczNWNFNTVjFVeXRwM1AyU3dFUWs1Y2FmVm5YVF9nekhXY0hnMnhOQk4xdHpoYnpGWkUteDdlcDVRLUM3SE1Oa1RpSXZGZEt6N1hjSC1GZU1CVjRsS2V6NFdJdm1fY1RUdU45ZWJoQWxRT2ZzSmNIazdBNDg2QzduY3JIZXIxVmNIcl9nUzZDUk1OUllMLVpIaEVMcXpXMmVUM2tISjhVbHB2dEhLOEZxX29jYTNUWnRNNzNnSENx?oc=5",
+   "source": "The Washington Post",
+   "time": "12/27 01:53"
   },
   {
-   "topic": "중앙은행",
-   "title": "Japan’s Tokyo core inflation accelerates to 3.1%, strengthening case for further BOJ rate hikes",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDBiZ1FlaUhuV01pNmdvengxWVJtX1dra3A0YnpBUXBwbkI2ZXZ1dDF3YnN5TXA5TjJmSDF3ekJFY3BUYWJGMEZ0b3AxTzRCSnZ5aWNUS3BsZmw4U1BiOVEyNlVyQ09pSGdiMlBMdlZLdlNjalRoajFCNVg0OVI5TEZ2NXVZQWtIeWFNZHFoY1psZ25TWHhKcTM0UkNGUkNQOWpTSi11cVE0MDhVLVhFSGRVWFNPS2Fj?oc=5",
-   "source": "Tekedia",
-   "time": "12/25 23:16"
+   "topic": "환율",
+   "title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTVvRFRuQmJuakI0Nl9OV25ibXU1TV9oNUFEby00RS1RajJBc3REYmpPU0ZOZkJwOURjbkI2ZkxjMHFsaEpNZUZBcGJHZXFhRUNBUXV3NFNpLXRrb0dwdE54dDhtbVVlYmdxdTNRVENfRDhBY1B3UTI3NnF4ckNwa3VOaEZWSDFUTG8waQ?oc=5",
+   "source": "Vietnam.vn",
+   "time": "12/26 14:35"
   }
  ],
  "insight": null,
- "insight_time": "17:07"
+ "insight_time": "11:13"
 }
